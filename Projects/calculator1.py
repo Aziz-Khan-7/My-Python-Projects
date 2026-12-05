@@ -1,21 +1,24 @@
-# Python Calculator
+# A simple python calculator
 
-operator = input("Enter operator (+, -, *, /): ")
+print('~' * 100)
 
-num1 = float(input("Enter first number: "))
-num2 = float(input("Enter second number: "))
+op = input("What operation do you want to use? (+ - * /) ")
 
-if operator == "+":
-    result = num1 + num2
-    print(round(result, 3))
-elif operator == "-":
-    result = num1 - num2
-    print(round(result, 3))
-elif operator == "*":
-    result = num1 * num2
-    print(round(result, 3))
-elif operator == "/":
-    result = num1 / num2
-    print(round(result, 3))
+num_1 = int(input("First Number: "))
+num_2 = int(input("Second Number: "))
+
+print('~' * 100)
+
+if op == '+':
+    print(f'The answer is {num_1 + num_2}')
+elif op == '-':
+    print(f'The answer is {num_1 - num_2}')
+elif op == '/':
+    print(f'The answer is {num_1 / num_2}')
+elif op == '*':
+    print(f'The answer is {num_1 * num_2}')
 else:
-    print(f"{operator} is not a valid operator")
+    print(f'Invalid Operation: "{op}" please try again')
+
+print('~' * 100)
+
