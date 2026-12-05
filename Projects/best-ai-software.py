@@ -38,3 +38,5 @@ else:
     print("No problem! You can always subscribe later if you change your mind.")
 
 print("Thank you for using Australia's Best AI Software. Have a great day, " + name + "!")
+
+# a cringe program i coded long back...
