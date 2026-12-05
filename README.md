@@ -28,7 +28,7 @@ This repository contains my **first Python projects** — simple exercises to ac
 I’m looking to expand my Python skills and also learning (in the future):
 
 - Web development (HTML, CSS, SQL, JavaScript, Next.js)
-- AI/ML (APIs, Hugging Face, OOP (Object Oriented Programming), CCID, RAG, Data, and more!)
+- AI/ML (APIs, Hugging Face, OOP (Object Oriented Programming), CI/CD, RAG, Data, and more!)
 - Retrieval, Evaluation, Production Reliability
 - Git and Github
 - LLM orchestration
