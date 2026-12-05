@@ -25,13 +25,17 @@ This repository contains my **first Python projects** — simple exercises to ac
 
 ## 🌱 Future Goals
 
-I’m looking to expand my Python skills and also learning (in the future):
+**Currently learning**
+- Python fundamentals (Grok Academy)
+- CS50P (Harvard edX)
 
-- Web development (HTML, CSS, SQL, JavaScript, Next.js)
-- AI/ML (APIs, Hugging Face, OOP (Object Oriented Programming), CI/CD, RAG, Data, and more!)
-- Retrieval, Evaluation, Production Reliability
-- Git and Github
-- LLM orchestration
+**Next**
+- Web development: HTML/CSS → JavaScript → React → Next.js
+- SQL and PostgreSQL
+
+**Later**
+- AI application layer: LLM APIs, RAG, evaluation
+- Deployment and tooling: Git, Docker, CI/CD
 
 ---
 
