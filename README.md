@@ -18,7 +18,7 @@ This repository contains my **first Python projects** — simple exercises to ac
 - CS50P (Harvard edX)
 - DataCamp
 - BroCode (YouTube)
-- VS Code (Intend suggestions off)
+- VS Code (Inline suggestions off)
 - Github Student Developer Pack
 
 ---
