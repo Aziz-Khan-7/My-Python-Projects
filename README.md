@@ -7,24 +7,19 @@ This repository contains my **first Python projects** — simple exercises to ac
 
 ## 🚀 Projects Included
 
-1. **Calculator 1** – a basic arithmetic calculator (add, subtract, multiply, divide).  
-2. **Calculator 2 ("Random Python Project")** – greets the user, collects information, and performs arithmetic based on user status.  
-3. **Weight Converter** – converts between kilograms and pounds.  
-4. **Temperature Converter** – converts Celsius ↔ Fahrenheit.  
-5. **Madlibs Game** – a fun word game that builds a story from user inputs.  
-6. **Shopping Cart Program** – calculates total cost of items based on price and quantity.  
-7. **Logical Operators Example** – demonstrates `and`, `or`, and `not` conditions in Python.
-8. More to come...
+1. Calculator 1 – a basic arithmetic calculator (add, subtract, multiply, divide). 
+2. More to come...
 
 ---
 
-## 🛠 Tools I'm using to learn:
+## 🛠 Tools I'm/will be using to learn:
 
 - Grok Academy (free for Au and NZ students)
 - CS50P (Harvard edX)
-- BroCode
+- DataCamp
+- BroCode (YouTube)
 - VS Code (Intend suggestions off)
-- Github
+- Github Student Developer Pack
 
 ---
 
