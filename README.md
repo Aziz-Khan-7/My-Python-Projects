@@ -1,7 +1,7 @@
 # My Python Projects
 
-Hi! 👋 My name is Aziz, I’m 14 years old, and I’m a high school student learning Python and Web Development.  
-This repository contains my **first Python projects** — simple but fun exercises to practice programming basics.  
+Hi! 👋 My name is Aziz, I’m 15 years old, and I’m a high school student learning Python and Web Dev and AI/ML in the future.  
+This repository contains my **first Python projects** — simple exercises to actually learn programming.  
 
 ---
 
@@ -13,58 +13,30 @@ This repository contains my **first Python projects** — simple but fun exercis
 4. **Temperature Converter** – converts Celsius ↔ Fahrenheit.  
 5. **Madlibs Game** – a fun word game that builds a story from user inputs.  
 6. **Shopping Cart Program** – calculates total cost of items based on price and quantity.  
-7. **Logical Operators Example** – demonstrates `and`, `or`, and `not` conditions in Python.  
+7. **Logical Operators Example** – demonstrates `and`, `or`, and `not` conditions in Python.
+8. More to come...
 
 ---
 
-## 🎯 Purpose
+## 🛠 Tools I'm using to learn:
 
-These projects helped me practice:
-
-- Variables and data types  
-- User input and output  
-- Conditional statements (`if`, `elif`, `else`)  
-- Arithmetic operations  
-- Logical operators (`and`, `or`, `not`)  
-- Writing structured Python programs  
-
----
-
-## 🛠 Tools & Skills Learned
-
-- **Python 3** – basic syntax, operators, and input/output  
-- Problem-solving with step-by-step logic  
-- Structuring code with clear comments  
-- Debugging beginner errors  
-- Making code readable and user-friendly  
+- Grok Academy (free for Au and NZ students)
+- CS50P (Harvard edX)
+- BroCode
+- VS Code (Intend suggestions off)
+- Github
 
 ---
 
 ## 🌱 Future Goals
 
-I’m looking to expand my Python skills by building:
+I’m looking to expand my Python skills and also learning (in the future):
 
-- Mini games (tic-tac-toe, number guessing game)  
-- More advanced calculators (like BMI calculator, loan calculator)  
-- File handling programs (saving user data, reading/writing files)  
-- Simple automation scripts (e.g., text-based to-do list)  
-- Learning functions and modules to make my code more organized  
-
----
-
-## 📂 Repository Structure
-
-My-Python-Projects/
-├── LICENSE
-├── README.md
-  └── projects/
-    ├── calculator1.py
-    ├── calculator2_random_project.py
-    ├── weight_converter.py
-    ├── temperature_converter.py
-    ├── madlibs.py
-    ├── shopping_cart.py
-    └── logical_operators.py
+- Web development (HTML, CSS, SQL, JavaScript, Next.js)
+- AI/ML (APIs, Hugging Face, OOP (Object Oriented Programming), CCID, RAG, Data, and more!)
+- Retrieval, Evaluation, Production Reliability
+- Git and Github
+- LLM orchestration
 
 ---
 
@@ -72,9 +44,10 @@ My-Python-Projects/
 
 I’d love to know:
 
-- How to make my code more **Pythonic**  
-- Any ideas for **new beginner projects** I should try next  
-- Tips for organizing and improving beginner repositories  
+- How to make my code more efficient. 
+- Any ideas for projects to help me learn hands-on
+- Tips for organizing and improving beginner repositories
+- Tips on how to land a Tech Internship or job (in the future) 
 
 ---
 
@@ -83,5 +56,5 @@ I hope my projects inspire other beginners to start coding too! 🐍
 
 ---
 
-© 2025 Mohammed Aziz Khan.  
+© 2026 Mohammed Aziz Khan.  
 This project is licensed under the [MIT License](LICENSE).
