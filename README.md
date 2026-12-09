@@ -1,6 +1,6 @@
 # My Python Projects
 
-Hi! 👋 My name is Aziz, I’m 15 years old, and I’m a high school student learning Python and Web Dev and AI/ML in the future.  
+Hi! 👋 My name is Aziz, and I’m a high school student learning Python and Web Dev and AI/ML in the future.  
 This repository contains my **first Python projects** — simple exercises to actually learn programming.  
 
 ---
