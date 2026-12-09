@@ -7,8 +7,9 @@ This repository contains my **first Python projects** — simple exercises to ac
 
 ## 🚀 Projects Included
 
-1. Calculator 1 – a basic arithmetic calculator (add, subtract, multiply, divide). 
-2. More to come...
+1. Calculator 1 – a basic arithmetic calculator (add, subtract, multiply, divide).
+2. Calculator 2 - a calculator with a while loop (runs forever unless user quits)
+3. More to come...
 
 ---
 
